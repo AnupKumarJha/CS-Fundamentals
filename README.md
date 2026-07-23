@@ -1,6 +1,7 @@
 # Comprehensive 4-Year Computer Science Curriculum
 
-This document provides a complete, 4-year Computer Science curriculum concentrated
+This document provides a complete, 4-year Computer Science curriculum
+concentrated
 into a single file. It is designed to be given to anyone joining our company,
 allowing absolute beginners to learn incrementally. All concepts are broken down
 to their absolute foundation using a first-principles approach.
@@ -18,14 +19,27 @@ signals. From basic electronic components like transistors, we build logic gates
 #### Course 1.1.2: Computer Architecture Basics
 
 Using logic gates, we build arithmetic logic units (ALUs) and memory units. We
-explore how memory works at the physical level and how the CPU reads and executes
-instructions.
+explore how memory works at the physical level: how a single bit is stored using
+flip-flops, how these are chained into registers, and how large arrays of memory
+cells are addressed using decoders. We break down the CPU into its fundamental
+components: the control unit, the datapath, and registers. We understand the
+fetch-decode-execute cycle from first principles, tracing an electrical signal
+as
+it reads an instruction from memory, interprets the opcode, and performs the
+necessary computation or data movement.
 
 #### Course 1.1.3: Human-Computer Interfaces
 
-How do monitors work? We cover the physics of light, pixels, and how electrical
-signals are converted into visual output. We also explore input devices like
-keyboards and mice from a first-principles perspective.
+How do humans interact with computers? We start with the monitor: we cover the
+physics of light, how liquid crystals twist to block or allow light (LCD), or
+how individual LEDs emit light (OLED). We trace the journey of a pixel: from a
+value in the computer's video memory (VRAM), to the graphics processing unit
+(GPU) converting it into an electrical signal, down to the specific voltage
+applied to a sub-pixel on the screen to produce a specific color. We also
+explore input devices from first principles: how a keyboard matrix detects a
+pressed switch, how a mouse uses optical sensors and image processing to track
+movement, and how these physical actions are converted into digital interrupts
+for the CPU.
 
 ### Year 1, Semester 2: Introduction to Software
 
@@ -43,9 +57,14 @@ assembly instructions.
 
 #### Course 1.2.3: Basic Operating System Concepts
 
-What is an operating system? We learn how a basic kernel manages hardware
-resources, handles interrupts, and allows multiple programs to run seemingly at
-the same time.
+What is an operating system? At its core, it is the first program that runs,
+acting as a bridge between the hardware and user applications. We learn how a
+basic kernel manages hardware resources and handles interrupts. We explore the
+concept of time-sharing from first principles: how a hardware timer triggers an
+interrupt, pausing the current program, saving its state (registers and program
+counter), and loading another program's state. This creates the illusion that
+multiple programs are running simultaneously, a foundational concept for all
+modern computing.
 
 ## Year 2: Core Computer Science
 
@@ -72,9 +91,15 @@ how the operating system creates the illusion of infinite memory for processes.
 
 #### Course 2.2.1: Advanced Operating Systems
 
-How does a modern OS work? We explore processes, threads, concurrency, and file
-systems. We learn how the OS isolates processes to ensure stability and
-security.
+How does a modern OS work? We delve into the lifecycle of a process: how it is
+created (e.g., fork/exec), how the OS maintains process control blocks (PCBs) in
+memory to track each running instance, and how context switching works at the
+assembly level. We explore threads as lightweight processes, the challenges of
+concurrency, and synchronization primitives like mutexes and semaphores built
+from atomic hardware instructions. We also examine file systems from first
+principles: how magnetic platters or flash cells store bits, and how the OS
+structures this raw storage into logical concepts like inodes, directories, and
+files, ensuring data integrity and fast retrieval.
 
 #### Course 2.2.2: Computer Networks from Scratch
 
